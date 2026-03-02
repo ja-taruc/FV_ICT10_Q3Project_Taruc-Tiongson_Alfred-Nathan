@@ -1,0 +1,144 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create an account</title>
+    <!-- PyScript CSS -->
+    <link
+      rel="stylesheet"
+      href="https://pyscript.net/releases/2025.7.3/core.css"
+    />
+    <!-- PyScript JS -->
+    <script
+      type="module"
+      src="https://pyscript.net/releases/2025.7.3/core.js"
+    ></script>
+
+    <style>
+@import url('https://fonts.googleapis.com/css?family=Poppins:400,500,600,700&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body{
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #0A4C86;
+}
+
+
+.container{
+  background: #fff;
+  width: 520px;              
+  padding: 50px;             
+  border-radius: 15px;      
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+  border-color: #0A4C86;
+  border-width: thin;
+  border-style: solid;
+}
+
+.container h2{
+  font-size: 34px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 35px;
+  color: #0A4C86; 
+}
+
+
+.form-group{
+  margin: 30px 0;
+}
+
+.form-group input{
+  height: 55px;              
+  width: 100%;
+  padding-left: 15px;
+  font-size: 18px;
+  border: 1px solid silver;
+  border-radius: 15px;
+  transition: 0.3s ease;
+}
+
+.form-group input:focus{
+  border-color: #EF4985;
+  border-bottom-width: 2px;
+  outline: none;
+}
+
+
+button{
+  height: 55px;
+  width: 100%;
+  border: none;
+  border-radius: 15px;
+  color: #FFFFFF;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+  background: linear-gradient(135deg, #0A4C86, #19A272);
+  transition: all 0.3s ease;
+}
+
+button:hover{
+  background: linear-gradient(135deg, #AD2358, #EF4985);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+
+.message{
+  margin-top: 25px;
+  padding: 18px;
+  border-radius: 6px;
+  font-weight: 500;
+  display: none;
+  text-align: center;
+}
+
+.message.success{
+  background: #19A272; 
+  color: white;
+  border-radius: 15px;
+}
+
+.message.error{
+  background: #AD2358;
+  color: white;
+  border-radius: 15px;
+}
+</style>
+
+
+  </head>
+  <center>
+  <body>
+  <div class="container">
+    <h2>Create an account</h2>
+
+    <div class="form-group">
+      <input type="text" placeholder="Username" id="username" minlength="7" required>
+    </div>
+
+    <div class="form-group">
+      <input type="password" placeholder="Password" id="password" minlength="10" required>
+    </div>
+
+    <button id="submit-btn" py-click="submit_form">Login</button>
+
+    <div class="message" id="result"></div>
+
+    <py-script src="main.py"></py-script>
+  </div>
+</body>
+</center>
+</html>
